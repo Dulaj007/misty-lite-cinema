@@ -39,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+!.env.example
+
+# raw source images (the site uses the optimised copies in public/assets)
+/assets/
+
+# local QA screenshots (README images live in docs/images)
+/docs/screenshots/
+
+# images no longer used by the site (see docs/ASSETS.md)
+/public/assets/brand/logo-misty-lite.png
+/public/assets/backdrops/avengers-doomsday.webp
+/public/assets/screens/screen-vip.webp
+/public/assets/seats/seats-row.webp
+
+# editor / assistant local settings
+.claude/settings.local.json

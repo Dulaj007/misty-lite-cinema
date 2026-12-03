@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // cacheComponents / partialPrefetching (enabled by the scaffold) are off on purpose.
+  // See docs/DECISIONS.md: we use route-level ISR (`revalidate`) per the spec.
   turbopack: {
     rules: {
       "*.css": {
